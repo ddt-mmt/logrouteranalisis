@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+netmiko
+jinja2
+python-multipart
+httpx
